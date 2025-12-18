@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales - Timeless Watches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <h1>⌚ Luxora Watches</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Sales</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="order.html">My Order</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2>🔥 Mega Sale - Up to 50% OFF 🔥</h2>
+
+    <!-- Men Section -->
+    <h3 class="category-title">⌚ Men</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <span class="sale-badge">50% OFF</span>
+        <img src="images/rolex (1).png" alt="Men Watch">
+        <h3>Rolex Watch</h3>
+        <p><span class="old-price">$400</span> <span class="new-price">$199</span></p>
+        <button class="btn" onclick="addToCart('Rolex Watch',199)">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="sale-badge">30% OFF</span>
+        <img src="images/cho1.png" alt="Men Shoes">
+        <h3>Chopard watch</h3>
+        <p><span class="old-price">$170</span> <span class="new-price">$120</span></p>
+        <button class="btn" onclick="addToCart('Chopard watch',120)">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="sale-badge">25% OFF</span>
+        <img src="images/ble3.png" alt="Men Clothes">
+        <h3>Breitling watch</h3>
+        <p><span class="old-price">$240</span> <span class="new-price">$180</span></p>
+        <button class="btn" onclick="addToCart('Breitling watch',180)">🛒 Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Women Section -->
+    <h3 class="category-title">⌚ Women</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <span class="sale-badge">40% OFF</span>
+        <img src="images/cho6.png" alt="Women Watch">
+        <h3>Chopard Watch</h3>
+        <p><span class="old-price">$250</span> <span class="new-price">$150</span></p>
+        <button class="btn" onclick="addToCart('CK Watch',150)">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="sale-badge">35% OFF</span>
+        <img src="images/cartier (5).png" alt="Women Clothes">
+        <h3>Cartier watch</h3>
+        <p><span class="old-price">$200</span> <span class="new-price">$130</span></p>
+        <button class="btn" onclick="addToCart('cartier watch',130)">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="sale-badge">20% OFF</span>
+        <img src="images/blan (6).png" alt="Women Beauty Product">
+        <h3>Blancpain watch</h3>
+        <p><span class="old-price">$110</span> <span class="new-price">$90</span></p>
+        <button class="btn" onclick="addToCart('blancpain watch',90)">🛒 Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <span class="sale-badge">45% OFF</span>
+        <img src="images/cho3.png" alt="Women Shoes">
+        <h3>Chopard watch</h3>
+        <p><span class="old-price">$200</span> <span class="new-price">$110</span></p>
+        <button class="btn" onclick="addToCart('Chopard watch',110)">🛒 Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Timeless Watches | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

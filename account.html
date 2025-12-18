@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxora Watches - Account</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Luxora Watches</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="sales.html">Sales</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="myorder.html">My Order</a>
+      <a href="account.html" class="active">Account</a>
+    </div>
+  </nav>
+   <header class="hero">
+    <h2>My Account</h2>
+  </header>
+
+  <!-- Account Container -->
+  <div class="account-container">
+
+    <!-- Forms Section -->
+    <div id="forms-container" class="card">
+
+      <div class="form-toggle">
+        <button id="login-toggle" class="active">Login</button>
+        <button id="register-toggle">Register</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="form-content">
+        <h2>Login</h2>
+        <label for="login-email">Email:</label>
+        <input type="email" id="login-email" required>
+        <label for="login-password">Password:</label>
+        <input type="password" id="login-password" required>
+        <button type="submit" class="btn">Login</button>
+        <p class="account-toggle">Don't have an account? <a id="show-register">Register here</a></p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" class="form-content" style="display: none;">
+        <h2>Register</h2>
+        <label for="register-name">Full Name:</label>
+        <input type="text" id="register-name" required>
+        <label for="register-email">Email:</label>
+        <input type="email" id="register-email" required>
+        <label for="register-password">Password:</label>
+        <input type="password" id="register-password" required>
+        <label for="register-confirm-password">Confirm Password:</label>
+        <input type="password" id="register-confirm-password" required>
+        <button type="submit" class="btn">Register</button>
+        <p class="account-toggle">Already have an account? <a id="show-login">Login here</a></p>
+      </form>
+
+      <!-- Guest Option -->
+      <div class="guest-option" style="text-align:center; margin-top:20px;">
+        <button id="guest-btn" class="btn guest-btn">Continue as Guest</button>
+      </div>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard" class="card" style="display: none;">
+      <h2>Welcome, <span id="user-name"></span>!</h2>
+      <p>Email: <span id="user-email"></span></p>
+      <button id="logout-btn" class="btn">Logout</button>
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="account.js"></script>
+</body>
+</html>
